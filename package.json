@@ -1,0 +1,33 @@
+{
+  "name": "onboarding-two",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "workspaces": [
+    "apps/*",
+    "packages/*",
+    "server",
+    "mock-services/*",
+    "shared"
+  ],
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "contently": "npm run dev --workspace=contently"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@emotion/styled": "^11.14.1",
+    "@mui/material": "^9.0.0",
+    "babel-loader": "^10.1.1",
+    "html-webpack-plugin": "^5.6.7",
+    "path": "^0.12.7",
+    "react-router-dom": "^7.14.2",
+    "url": "^0.11.4",
+    "webpack": "^5.106.2",
+    "webpack-dev-server": "^5.2.3",
+    "zustand": "^5.0.12"
+  }
+}
